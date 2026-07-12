@@ -1,0 +1,125 @@
+:root{
+  --bg:#0B1120;
+  --card:#111827;
+  --primary:#6366F1;
+  --accent:#8B5CF6;
+  --text:#F8FAFC;
+  --gray:#94A3B8;
+  --border:rgba(255,255,255,.08);
+  --glow:rgba(99,102,241,.45);
+
+  --font-heading:'Space Grotesk',sans-serif;
+  --font-body:'Poppins',sans-serif;
+
+  --radius-sm:12px;
+  --radius-md:20px;
+  --radius-lg:28px;
+
+  --container:1200px;
+
+  --shadow:0 10px 40px rgba(0,0,0,.35);
+  --glass:blur(18px);
+
+  --transition:.35s ease;
+  --section-space:120px;
+}
+
+*,
+*::before,
+*::after{box-sizing:border-box;margin:0;padding:0}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:
+      radial-gradient(circle at top right, rgba(99,102,241,.15), transparent 30%),
+      radial-gradient(circle at bottom left, rgba(139,92,246,.10), transparent 35%),
+      var(--bg);
+  color:var(--text);
+  font-family:var(--font-body);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:
+      linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size:40px 40px;
+  opacity:.25;
+  pointer-events:none;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+section{
+  width:min(92%,var(--container));
+  margin:auto;
+  padding:var(--section-space) 0;
+}
+
+h1,h2,h3{
+  font-family:var(--font-heading);
+  line-height:1.15;
+}
+
+.glass-card{
+  background:rgba(17,24,39,.72);
+  backdrop-filter:var(--glass);
+  border:1px solid var(--border);
+  border-radius:var(--radius-md);
+  box-shadow:var(--shadow);
+  padding:2rem;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:.95rem 1.6rem;
+  border-radius:999px;
+  transition:var(--transition);
+  font-weight:600;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:white;
+}
+
+.btn-secondary{
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.03);
+}
+
+.btn-whatsapp{
+  background:#25D366;
+  color:white;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-whatsapp:hover{
+  transform:translateY(-3px);
+}
+
+@media(max-width:768px){
+  :root{
+    --section-space:80px;
+  }
+}

@@ -1,0 +1,13 @@
+*,
+*::before,
+*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{min-height:100vh;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;}
+img,svg,video,canvas,picture{display:block;max-width:100%;}
+ul,ol{list-style:none;}
+a{text-decoration:none;color:inherit;}
+input,button,textarea,select{font:inherit;}
+button{cursor:pointer;border:none;background:none;}
+table{border-collapse:collapse;}
+::selection{background:#6366F1;color:#fff;}
+:focus-visible{outline:2px solid #6366F1;outline-offset:4px;}
