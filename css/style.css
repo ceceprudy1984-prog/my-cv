@@ -203,7 +203,9 @@ header{
 
     position:relative;
 
-    width:380px;
+    width:400px;
+
+    height: 500px;
 
     aspect-ratio:1;
 
@@ -211,9 +213,7 @@ header{
 
     border-radius:30px;
 
-    border:1px solid rgba(255,255,255,.08);
-
-    box-shadow:0 25px 60px rgba(0,0,0,.45);
+    box-shadow:0 25px 60px rgba(194, 191, 191, 0.45);
 
     transition:.5s;
 }
